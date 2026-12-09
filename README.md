@@ -28,7 +28,15 @@ Depois, acesse <http://localhost:8000/>.
 
 ## Publicação
 
-O site é publicado pelo GitHub Pages a partir da branch `main`, no diretório raiz.
+O site é publicado pelo GitHub Pages a partir da branch `main`, no diretório raiz,
+com domínio próprio e HTTPS forçado:
+
+- <https://mscred-backup-oauth.fabricadesoftware-lab.bid/>
+- <https://mscred-backup-oauth.fabricadesoftware-lab.bid/privacy.html>
+- <https://mscred-backup-oauth.fabricadesoftware-lab.bid/terms.html>
+
+O domínio é configurado no arquivo `CNAME` e o DNS é gerenciado na Cloudflare
+(registro `CNAME mscred-backup-oauth` → `edualexandre.github.io`, modo "DNS only").
 Não há etapa de build.
 
 ## Segurança
