@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — MScred Backup HostGator</title>
+  <meta name="description" content="Política de Privacidade do MScred Backup HostGator: finalidade, dados acessados, uso da API do Google Drive, credenciais, retenção e revogação.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://edualexandre.github.io/mscred-backup-oauth/privacy.html">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="MScred Backup HostGator — página inicial">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text">MScred <strong>Backup HostGator</strong></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="privacy.html" aria-current="page">Privacidade</a></li>
+          <li><a href="terms.html">Termos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <article class="container narrow legal">
+      <header class="legal-header">
+        <p class="eyebrow">Documento legal</p>
+        <h1>Política de Privacidade</h1>
+        <p class="meta">Aplicação: MScred Backup HostGator · Última atualização: 9 de dezembro de 2026.</p>
+      </header>
+
+      <section aria-labelledby="escopo">
+        <h2 id="escopo">1. Escopo e responsável pelo tratamento</h2>
+        <p>
+          Esta política descreve como o <strong>MScred Backup HostGator</strong> trata dados
+          no contexto da automação de backup entre a aplicação hospedada na HostGator e uma
+          conta do Google Drive. A ferramenta é operada pelo titular da conta
+          <a href="https://github.com/EduAlexandre" rel="noopener">EduAlexandre</a> no GitHub,
+          doravante “operador”.
+        </p>
+        <p>
+          O site institucional publicado no GitHub Pages é estático: não recebe uploads,
+          não executa a rotina de backup e não armazena os arquivos copiados.
+        </p>
+      </section>
+
+      <section aria-labelledby="finalidade">
+        <h2 id="finalidade">2. Finalidade do tratamento</h2>
+        <p>
+          Os dados são tratados exclusivamente para realizar e verificar backups autorizados
+          de arquivos da aplicação, preservando uma cópia adicional em nuvem para recuperação
+          em caso de falha, exclusão acidental ou incidente no servidor de origem.
+        </p>
+        <p>
+          Não há uso dos dados para publicidade, perfilamento, venda, decisões de crédito
+          ou finalidades alheias ao backup.
+        </p>
+      </section>
+
+      <section aria-labelledby="dados">
+        <h2 id="dados">3. Categorias de dados acessados</h2>
+        <p>A automação pode acessar, conforme a seleção feita pelo operador:</p>
+        <ul>
+          <li>arquivos e diretórios da aplicação incluídos na rotina de backup;</li>
+          <li>metadados necessários à cópia e à verificação, como nome, caminho, tamanho, data de modificação e somas de verificação;</li>
+          <li>informações técnicas de execução, como registros de erro e status da transferência.</li>
+        </ul>
+        <p>
+          A ferramenta não tem como finalidade acessar dados de clientes, dados financeiros,
+          propostas comerciais ou conteúdos fora do escopo de backup definido pelo operador.
+        </p>
+      </section>
+
+      <section aria-labelledby="google-api">
+        <h2 id="google-api">4. Uso da API do Google Drive e Uso Limitado</h2>
+        <p>
+          A integração utiliza a API do Google Drive por meio de autorização OAuth concedida
+          pelo operador. O acesso é limitado às operações necessárias à cópia, listagem e
+          verificação dos arquivos de backup.
+        </p>
+        <p>
+          O uso das informações recebidas das APIs do Google segue a
+          <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>,
+          incluindo os requisitos de Uso Limitado (Limited Use). Em particular:
+        </p>
+        <ul>
+          <li>as informações são usadas apenas para fornecer ou melhorar a funcionalidade de backup descrita nesta política;</li>
+          <li>não são vendidas nem transferidas a terceiros, exceto quando necessário para fornecer a funcionalidade, cumprir obrigação legal ou mediante consentimento;</li>
+          <li>não são usadas para publicidade personalizada ou mensuração de anúncios;</li>
+          <li>não são usadas para determinar capacidade de crédito ou para concessão de empréstimos;</li>
+          <li>não há leitura humana do conteúdo, salvo necessidade de segurança, cumprimento de obrigação legal ou consentimento do titular.</li>
+        </ul>
+        <p>
+          Esta política não representa verificação, aprovação ou certificação pelo Google.
+        </p>
+      </section>
+
+      <section aria-labelledby="armazenamento">
+        <h2 id="armazenamento">5. Armazenamento e gerenciamento dos backups</h2>
+        <p>
+          Os backups são gravados na conta do Google Drive autorizada pelo operador, em
+          estrutura de pastas definida por ele. O site institucional não participa desse
+          armazenamento.
+        </p>
+        <p>
+          A cópia ocorre diretamente entre a HostGator e o Google Drive por conexão HTTPS.
+          O Google trata os dados conforme os próprios termos e políticas.
+        </p>
+      </section>
+
+      <section aria-labelledby="credenciais">
+        <h2 id="credenciais">6. Proteção das credenciais OAuth</h2>
+        <p>
+          <strong>Estado atual:</strong> as credenciais OAuth e os tokens de acesso ficam
+          armazenados localmente na máquina que executa o Rclone, em arquivo de configuração
+          do próprio operador. Esses arquivos não são publicados neste repositório nem neste site.
+        </p>
+        <p>
+          <strong>Medidas previstas:</strong> restringir permissões de leitura do arquivo de
+          configuração, evitar máquinas compartilhadas, revogar e substituir tokens em caso de
+          exposição e manter o acesso administrativo limitado ao operador. Medidas de
+          criptografia adicional do arquivo de configuração não estão implementadas nesta data.
+        </p>
+      </section>
+
+      <section aria-labelledby="acesso">
+        <h2 id="acesso">7. Controle de acesso</h2>
+        <p>
+          <strong>Estado atual:</strong> o acesso à rotina depende das credenciais do servidor
+          de origem e da conta Google autorizada. Não há usuários adicionais cadastrados na aplicação.
+        </p>
+        <p>
+          <strong>Medidas previstas:</strong> adotar autenticação multifator na conta Google,
+          aplicar o princípio do menor privilégio e revisar periodicamente os acessos.
+          Tais medidas dependem de configuração do operador e não são declaradas como já concluídas.
+        </p>
+      </section>
+
+      <section aria-labelledby="compartilhamento">
+        <h2 id="compartilhamento">8. Compartilhamento e transferência de dados</h2>
+        <p>
+          Os dados não são vendidos, alugados ou compartilhados com terceiros para fins
+          comerciais. A transferência ocorre entre os serviços estritamente necessários:
+          a hospedagem de origem (HostGator) e o armazenamento de destino (Google Drive).
+        </p>
+        <p>
+          Não há transferência para outros provedores, ferramentas de analytics ou serviços
+          de publicidade.
+        </p>
+      </section>
+
+      <section aria-labelledby="retencao">
+        <h2 id="retencao">9. Retenção e exclusão</h2>
+        <p>
+          Não há prazo de retenção automático definido nesta política. A retenção é definida
+          pelo operador, conforme a necessidade de recuperação da aplicação.
+        </p>
+        <p>
+          A exclusão pode ser realizada pelo operador diretamente no Google Drive ou por meio
+          do Rclone. Não há compromisso de exclusão automática após prazo específico.
+        </p>
+      </section>
+
+      <section aria-labelledby="revogacao">
+        <h2 id="revogacao">10. Revogação das permissões</h2>
+        <p>
+          O operador pode revogar o acesso da aplicação à conta Google a qualquer momento em
+          <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.
+          Após a revogação, a rotina deixa de conseguir acessar o Google Drive até que uma nova
+          autorização seja concedida.
+        </p>
+        <p>
+          Tokens locais remanescentes devem ser removidos pelo operador do arquivo de
+          configuração do Rclone.
+        </p>
+      </section>
+
+      <section aria-labelledby="contato">
+        <h2 id="contato">11. Contato</h2>
+        <p>
+          Dúvidas, solicitações ou comunicações sobre esta política devem ser enviadas pelo
+          canal público autorizado:
+          <a href="https://github.com/EduAlexandre/mscred-backup-oauth/issues" rel="noopener">github.com/EduAlexandre/mscred-backup-oauth/issues</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="alteracoes">
+        <h2 id="alteracoes">12. Alterações desta política</h2>
+        <p>
+          Esta política pode ser atualizada para refletir mudanças na integração ou nos
+          requisitos aplicáveis. A data de última atualização será revisada a cada alteração.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>MScred Backup HostGator — páginas institucionais.</p>
+      <p class="footer-meta">Última atualização: 9 de dezembro de 2026.</p>
+    </div>
+  </footer>
+</body>
+</html>
